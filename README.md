@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Cloudflare Cache & CDN](https://cloudflare.com)**  
-
-  Global Anycast edge caching network across 300+ cities featuring Cache Reserve persistent object storage, Tiered Cache, cache tags instant purging, and programmable Cache Rules.
-
-
-
-- **[Fastly](https://fastly.com)**  
-
-  Software-defined edge cloud and real-time CDN renowned for sub-150ms global surrogate-key purging, programmable VCL caching logic, request collapsing, and streaming media acceleration.
-
-
-
-- **[Varnish Enterprise](https://varnish-software.com)**  
-
-  Commercial high-performance HTTP accelerator and private CDN platform adding Massive Storage Engine (MSE) disk persistence, TLS termination, and high-availability clustering on top of Varnish.
-
-
-
-- **[Akamai Intelligent Edge Platform](https://akamai.com)**  
-
-  World's most distributed edge delivery network operating across thousands of ISP edge locations for web performance, adaptive media delivery, and dynamic API caching.
-
-
-
-- **[AWS CloudFront](https://amazon.com)**  
-
-  Managed global CDN integrated with AWS Origin Shield, Lambda@Edge, CloudFront Functions, and S3 for low-latency content and dynamic API caching.
-
-
-
-- **[Bunny.net (Bunny CDN)](https://bunny.net)**  
-
-  High-performance, developer-friendly global CDN and edge storage platform featuring Perma-Cache geo-replication, Bunny Optimizer, and predictable pay-as-you-go pricing.
-
-
-
-- **[Redis Enterprise](https://redis.io)**  
-
-  Managed, active-active geo-distributed in-memory database and caching platform delivering sub-millisecond read/write throughput, CRDT conflict resolution, and Redis-on-Flash tiering.
-
-
-
-- **[KeyCDN](https://keycdn.com)**  
-
-  High-speed European-headquartered Content Delivery Network offering HTTP/3, Brotli compression, Shield origin protection, instant cache purging, and real-time log forwarding.
-
-
-
-- **[StackPath (Edge Delivery & Caching Architecture)](https://stackpath.com)**  
-
-  Edge-centric CDN and caching architecture engineered around distributed edge PoPs, custom cache-control rules, and Anycast traffic routing.
-
-
-
-- **[Imperva Content Delivery Network](https://imperva.com)**  
-
-  Security-first global CDN combining intelligent static/dynamic edge caching, load balancing, and inline WAF/DDoS protection.
+| Platform | Description | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Cloudflare Cache & CDN](https://cloudflare.com)** | Global Anycast edge caching network across 300+ cities featuring Cache Reserve persistent object storage, Tiered Cache, cache tags instant purging, and programmable Cache Rules. | **$20/month** (Pro plan, billed annually; $25/mo month-to-month) | **Free Forever:** Unmetered standard HTML/web bandwidth, 3 Page Rules, 5 WAF custom rules, 100k Workers requests/day, 500 Pages builds/mo |
+| **[Fastly](https://fastly.com)** | Software-defined edge cloud and real-time CDN renowned for sub-150ms global surrogate-key purging, programmable VCL caching logic, request collapsing, and streaming media acceleration. | **$50/month** minimum spend (after free tier; $0.12/GB NA/EU, $0.01/10k requests) | **Free Forever:** 100 GB/month bandwidth, 1M requests/month, 5 TLS domains, 100k Image Optimizer requests/month |
+| **[Varnish Enterprise](https://varnish-software.com)** | Commercial high-performance HTTP accelerator and private CDN platform adding Massive Storage Engine (MSE) disk persistence, TLS termination, and high-availability clustering on top of Varnish. | **Hourly PAYG** on AWS/Azure Marketplace (varies by vCPU/instance size; custom annual contracts) | **30-day Free Trial:** Full enterprise feature set unlocked on AWS/Azure Marketplace (bound by VM limits; auto-converts to paid after 30 days) |
+| **[Akamai Intelligent Edge Platform](https://akamai.com)** | World's most distributed edge delivery network operating across thousands of ISP edge locations for web performance, adaptive media delivery, and dynamic API caching. | **~$0.01–$0.035/GB** (high-volume enterprise contracts); **$5/month** (Akamai Connected Cloud VPS) | **Promotional Trial:** $100 credit for new Akamai Connected Cloud accounts; Enterprise CDN PoC trials available via sales |
+| **[AWS CloudFront](https://amazon.com)** | Managed global CDN integrated with AWS Origin Shield, Lambda@Edge, CloudFront Functions, and S3 for low-latency content and dynamic API caching. | **$0.085/GB** (first 10 TB in NA/EU after free tier) | **Free Forever:** 1 TB/month data transfer out, 10M HTTP/HTTPS requests/month, 2M CloudFront Function invocations/month |
+| **[Bunny.net (Bunny CDN)](https://bunny.net)** | High-performance, developer-friendly global CDN and edge storage platform featuring Perma-Cache geo-replication, Bunny Optimizer, and predictable pay-as-you-go pricing. | **$1/month** minimum spend ($0.01/GB NA/EU Standard Network; $0.005/GB Volume Network) | **14-day Free Trial:** Monetary trial balance for testing CDN, Edge Storage, and Edge Scripting ($0 request fees) |
+| **[Redis Enterprise](https://redis.io)** | Managed, active-active geo-distributed in-memory database and caching platform delivering sub-millisecond read/write throughput, CRDT conflict resolution, and Redis-on-Flash tiering. | **$5/month** (Essentials 250 MB shared); **$200/month** minimum (Pro dedicated, $0.014/hr) | **Free Forever:** 30 MB memory, 100 ops/sec, 30 concurrent connections, 5 GB/month bandwidth, 1 database |
+| **[KeyCDN](https://keycdn.com)** | High-speed European-headquartered Content Delivery Network offering HTTP/3, Brotli compression, Shield origin protection, instant cache purging, and real-time log forwarding. | **$4/month** minimum usage ($0.04/GB NA/EU first 10 TB; $49 minimum deposit) | **14-day Free Trial:** Full feature access (no credit card required); first 3 CDN Zones permanently free |
+| **[StackPath (Edge Delivery & Caching Architecture)](https://stackpath.com)** | Edge-centric CDN and caching architecture engineered around distributed edge PoPs, custom cache-control rules, and Anycast traffic routing. *(Note: CDN service permanently shut down)* | **~$10–$15/month** (historical entry tier prior to shutdown) | **No Free Trial** (historically offered low-cost 1 TB entry plans without a free trial prior to shutdown) |
+| **[Imperva Content Delivery Network](https://imperva.com)** | Security-first global CDN combining intelligent static/dynamic edge caching, load balancing, and inline WAF/DDoS protection. | **~$59/month** (historical basic tier) or **$1.37/hr** (~$1,000+/mo on AWS Marketplace) | **30-day Free Trial:** Full Cloud WAF & Secure CDN suite, capped at 100 Mbps bandwidth (traffic null-routed if exceeded) |
 
 
 
